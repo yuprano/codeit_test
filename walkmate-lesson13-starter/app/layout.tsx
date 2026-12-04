@@ -28,6 +28,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                 <Link href="/">홈</Link>
                 <Link href="/about">소개</Link>
                 <Link href="/guide/start">이용 방법</Link>
+                <Link href="/service-area">이용 지역</Link>
                 <Link href="/faq">FAQ</Link>
               </nav>
               <Button type="button" variant="default" disabled>
